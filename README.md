@@ -576,3 +576,4 @@ Those should be of particular interest for RenPy users:
 + [magictools](https://github.com/ellisonleao/magictool)
 + [RespawnStack](https://respawnstack.com) - Curated directory of AI tools for game developers.
 + [delightful-creative-tools](https://codeberg.org/ADHDefy/delightful-creative-tools)
++ [Awesome Worldbuilding Lore Tools](https://github.com/grades2018/awesome-worldbuilding-lore-tools) - Curated tools for worldbuilding wikis, maps, naming, and lore continuity.
