@@ -476,6 +476,7 @@ While you can search through places like [DeviantArt](https://deviantart.com), [
 + [Incompetech](https://incompetech.com/music/royalty-free/music.html) - Kevin MacLeod's music. *Everyone* has heard it.
 + [caryoscelus](https://caryoscelus.bandcamp.com/)
 + [SpriteWright](https://violetpixel13.itch.io/rin-vn-sprite-sampler) - Free anime-style character sprites for visual novels: seven expressions and three outfits per character as 832x1248 straight-alpha PNGs, royalty-free for commercial and non-commercial use. AI-generated, and tagged as such on the store page.
++ [Broadside visual novel sprites](https://broadside2037.com/free-visual-novel-sprites) - 16 free anime characters as transparent PNGs: six expressions each, as waist-up, full-body and portrait images. CC0.
 + [PeriTune](https://peritune.com/)
 + [Alexander Zhelanov](https://soundcloud.com/alexandr-zhelanov)
 + [Savfk](https://soundcloud.com/savfk)
