@@ -228,6 +228,7 @@ Pieces of code big enough to be called libraries.
 + [RenpyPhoneSMS](https://github.com/israelrbb/RenpyPhoneSMS) - And another one.
 + [Elckarow/Phone](https://github.com/Elckarow/Phone) - Imitating a phone is a very common task.
 + [albireo-games/renpy_phone](https://github.com/albireo-games/renpy_phone) - It is a wheel people keep reinventing.
++ [Pocket Inbox](https://github.com/moisesaguiarjunior/renpy-pocket-inbox) - In-game notifications that open a specific chat, post or missed call. Includes a playable demo and Ren'Py UI tests.
 
 ### Extra content
 
