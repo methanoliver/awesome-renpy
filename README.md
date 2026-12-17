@@ -394,6 +394,7 @@ These are software unto themselves.
 + [renpydeskgen](https://github.com/Polymehr/renpydeskgen) - Shell script to generate Linux `*.desktop` files for RenPy games.
 + [vnproofer](https://github.com/devorbitus/vnproofer) - Project proofreading and spellchecking tool that works by passing scripts through [cspell](https://www.npmjs.com/package/cspell).
 + [renxel](https://github.com/KagariSoft/renxel) - Transmute RenPy translation files to Excel tables and back.
++ [CSV Clear](https://spinxix.itch.io/csv-clear) - Compares an old and a new dialogue.tab by Identifier and lists the lines a translator should re-check. Runs offline in the browser; free edition up to 100 lines per file, paid full edition.
 + [Ren'Py VSCode Project Template](https://github.com/tiliv/renpy-vscode-template) - a configuration for Visual Studio Code to enable running, linting and building from the IDE.
 + [Visual glBlendFunc + glBlendEquation Tool](https://www.andersriggelsen.dk/glblendfunc.php) - Not RenPy specific, this will be very helpful if you want to figure out `blend` transform property to get a particular visual effect.
 + [Node based script editor](https://github.com/FiendChain/ScriptEditor) - Kind of like Twine's dialogue tree view, but for RenPy.
