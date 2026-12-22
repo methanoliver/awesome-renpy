@@ -492,6 +492,7 @@ While you can search through places like [DeviantArt](https://deviantart.com), [
 + [LabChirp](https://labbed.itch.io/labchirp)
 + [SteosVoice](https://cybervoice.io/en/) - High quality AI-based speech synthesis useful for generating voice for visual novels.
 + [ElevenLabs](https://elevenlabs.io/app/sound-effects) - Online sound effect generator.
++ [FireVoice](https://github.com/fabwaseem/firevoice) - Free, open-source desktop app for generating character voice lines and sound effects on your own computer. Some optional models are non-commercial.
 
 #### Character sprite generators
 + [Online character creator](https://charactercreator.org) - online.
