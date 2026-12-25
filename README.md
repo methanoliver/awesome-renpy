@@ -402,6 +402,7 @@ These are software unto themselves.
 + [Ren'py => Python Generator](https://github.com/RetroIndieJosh/renpy-python-generator) - An utility to convert pure Python files to Python-In-RenPy syntax, allowing for easier editing.
 + [Renpy Parser](https://github.com/gameboxthing/renpy_parser) - Parses a lightweight text file markup format into RenPy script.
 + [renpyDialogToAudio](https://github.com/lugia19/renpyDialogToAudio) - Automatically generates voice for your project based on text originals using [elevenlabs](https://beta.elevenlabs.io/) TTS.
++ [renpy-aniwaffle](https://github.com/NaryaAI/renpy-aniwaffle) - Voices your project with [Aniwaffle](https://aniwaffle.com) TTS: one voice for English and Japanese, emotion, whispers, laughs, and native stereo for ASMR and headphone scenes.
 + [renpy-counter](https://github.com/b1f6c1c4/renpy-counter) -- Estimates the play-length for your project based on average reading speed. Requires node.js.
 
 #### Continuous integration
