@@ -456,6 +456,7 @@ No visual novel is complete without artwork and sound. Beware and carefully obse
 + [SFXMint](https://sfxmint.com/) - CC0 sound effects (UI, ambience, footsteps, doors, horror and more), AI-generated or procedurally synthesized. Individual WAV/MP3 downloads need no signup.
 + [DailySounds](https://dailysounds.org/?ref=awesomerenpy) - Free sound effects (UI clicks, doors, footsteps, ambience, horror hits) as MP3, WAV or OGG; commercial use allowed, credit optional, no sign-up.
 + [Cozy UI SFX Free Lite](https://yetiancai.itch.io/cozy-ui-sfx-free-lite) - 33 soft UI sounds (clicks, pops, confirms) for menus and dialogue screens, synthesized by code. Free, commercial use allowed, credit not required.
++ [Free Studio Packs (CC0)](https://github.com/haidood/free-studio-packs-cc0) - Public-domain CC0 collection with 50 original MIDI clips across 5 genres, REAPER templates, 16 stereo WAV convolution impulse responses, and a 45-WAV drum kit. Free, commercial use allowed, no attribution or signup required.
 + [FreePD](https://freepd.com/) - Music
 + [Altphotos](https://altphotos.com/) - CC0 stock photos ready to be mutated into artwork.
 + [Filmmusic](https://filmmusic.io/)
