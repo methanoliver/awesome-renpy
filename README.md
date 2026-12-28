@@ -207,6 +207,7 @@ Pieces of code big enough to be called libraries.
 + [renpy-rainbowtext](https://github.com/Lezalith/renpy-rainbowtext) - A rainbow text effect.
 + [renpy-word-description](https://github.com/valery-iwanofu/renpy-word-description) -- Text tooltips on hover over words.
 + [VN Sprite Kit](https://github.com/pixelpixi/spritewright/tree/main/renpy-vn-sprite-kit) - Declares a character's entire sprite set from the filenames in a folder, so adding an expression or an outfit needs no new `image` statement, and pre-rendered combinations get short names like `show rin uniform blush`. Includes the bottom-aligned framing transforms most projects end up rewriting.
++ [Ren'Py Branching State & Audio Prototype Kit](https://github.com/ouba-studio/renpy-branching-story-kit) - Drop-in Ren'Py 8 module and zero-dependency Python core for deterministic flags, clamped relationship arcs with named tiers, memory-recall continuity assertions, and exporting `.rpy` dialogue scripts to clean screenplays for local voice prototyping.
 
 ### Gameplay elements
 
