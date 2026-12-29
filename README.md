@@ -174,6 +174,8 @@ Templates to start off a new project containing commonly requested features a st
 + [renpy-minimal-template](https://github.com/enaielei/renpy-minimal-template) - Actually the complete reverse: A minimal working template, which contains none of the default GUI. Also contains the example of using the scarcely documented explicitly loadable modules feature.
 + [Easy Ren'Py GUI](https://github.com/shawna-p/EasyRenPyGui) - A template project intended to make it easier to deeply alter the default game UI.
 
++ [Cozy Bookshop Café Ren'Py VN Kit](https://quietchapterclub.itch.io/cozy-bookshop-cafe-renpy-vn-kit) - A cozy bookshop/café visual novel UI kit and project template (paid on itch.io, with a free Lite version; AI-assisted).
+
 ## Frameworks
 
 Pieces of code big enough to be called libraries.
