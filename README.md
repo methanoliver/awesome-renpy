@@ -186,6 +186,7 @@ Pieces of code big enough to be called libraries.
 + [Renpygame](https://github.com/DRincs-Productions/Renpygame) -- An attempt to resurrect the library that simplified porting [Pygame](https://www.pygame.org/news) code to RenPy.
 + [Puppitor](https://github.com/njunius/Puppitor) - A complicated sprite animation library.
 + [renpy-color-picker](https://github.com/shawna-p/renpy-color-picker) - What it says on the tin.
++ [Crela License SDK](https://github.com/crela-io/sdk/tree/main/packages/sdk-python#renpy) - Offline license check for paid games sold on the Crela marketplace. Pure Python with no dependencies, MIT licensed; copy it into `game/python-packages/`.
 
 ### Network
 
