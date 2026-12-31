@@ -200,6 +200,7 @@ Pieces of code big enough to be called libraries.
 + [RenPy Lipsync Plugin](https://github.com/Wendy-Nam/RenPy-Lipsync-Plugin) - A plugin that stitches the [Rhubarb automated lip sync engine](https://github.com/DanielSWolf/rhubarb-lip-sync) into RenPy.
 + [Autofocus](https://github.com/Elckarow/Autofocus) - A different technology to do the same.
 + [Speech Bubbles](https://github.com/RenpyRemix/speech-bubbles) - A unique look presenting novel text as speech bubbles.
++ [Kanti Tiny](https://github.com/kantiai/kanti-sdk/tree/main/games/renpy) - Offline English text to speech for Ren'Py 8 on desktop. Speaks a line from script, with a loudness value that can move a mouth. Apache-2.0.
 + [FancyText](https://github.com/yukinogatari/Ren-Py-FancyText) - Text that can fade in letter-by-letter, and appear in other interesting ways.
 + [Kinetic Text Tags](https://github.com/SoDaRa/Kinetic-Text-Tags) - Text that shakes, waves, bounces, scatters, etc.
 + [RPY-VNBE](https://github.com/rjscdev/RPY-VNBE) - A set of multiple libraries, including an achievement system and a number of text effects.
